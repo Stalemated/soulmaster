@@ -7,8 +7,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-@Mixin(value = ForcemasterClassMod.class, remap = false)
-public class ForcemasterInitMixin {
+@Mixin(ForcemasterClassMod.class)
+public abstract class ForcemasterInitMixin {
 
     @Inject(method = "onInitialize", at = @At("HEAD"))
     private void soulmaster$registerAttributesBeforeConfig(CallbackInfo ci) {
