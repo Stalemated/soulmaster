@@ -34,6 +34,7 @@ loom {
         generateRunConfig = true
         runDirectory = rootProject.file("run/${sc.current.project}")
         jvmArguments.add("-Dmixin.debug.export=true")
+        jvmArguments.add("-Dfabric.debug.disableModShuffle=true")
     }
 }
 
