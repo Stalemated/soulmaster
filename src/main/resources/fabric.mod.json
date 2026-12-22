@@ -28,8 +28,12 @@
         "minecraft": "${minecraft}",
         "java": ">=${java_version}",
         "fabric-api": "*",
+        "s_lib": ">=${slib}",
         "forcemaster_rpg": "*",
         "spell_engine": ">=0.15.0",
         "spell_power": ">=0.10.0"
+    },
+    "suggests": {
+        "yet_another_config_lib_v3": ">=3.6.6+1.20.1"
     }
 }

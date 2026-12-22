@@ -1,5 +1,34 @@
 {
   "effect.soulmaster.soul_overflow": "Soul Overflow",
   "effect.soulmaster.soul_barq_esna": "Flames of Baraqijal",
-  "attribute.name.generic.soulmaster.soul_fuse_modifier": "Soul Fuse"
+  "attribute.name.generic.soulmaster.soul_fuse_modifier": "Soul Fuse",
+
+  "soulmaster.config_screen.title": "Soulmaster Config",
+
+  "soulmaster.category.effects": "Effects",
+  "soulmaster.category.effects.desc": "Strength of the Soulmaster status effects. Every value applies per effect level.",
+
+  "soulmaster.group.soul_overflow": "Soul Overflow",
+  "soulmaster.group.soul_overflow.desc": "Buff that raises Soul Fuse and Soul spell power.",
+
+  "soulmaster.group.soul_barq_esna": "Flames of Baraqijal",
+  "soulmaster.group.soul_barq_esna.desc": "Debuff that weakens the target and leaves it open to Soul spells.",
+
+  "soulmaster.option.soul_overflow_soul_fuse_multiply": "Soul Fuse Bonus",
+  "soulmaster.option.soul_overflow_soul_fuse_multiply.desc": "Soul Fuse gained per level (0.15 = +15%).",
+
+  "soulmaster.option.soul_overflow_soul_power_multiply": "Soul Power Bonus",
+  "soulmaster.option.soul_overflow_soul_power_multiply.desc": "Soul spell power gained per level (0.05 = +5%).",
+
+  "soulmaster.option.soul_barq_esna_soul_damage_vulnerability": "Soul Vulnerability",
+  "soulmaster.option.soul_barq_esna_soul_damage_vulnerability.desc": "Extra Soul spell damage the target takes per level (0.2 = +20%).",
+
+  "soulmaster.option.soul_barq_esna_attack_damage_reduction": "Attack Damage Reduction",
+  "soulmaster.option.soul_barq_esna_attack_damage_reduction.desc": "Attack damage the target loses per level (0.15 = -15%).",
+
+  "soulmaster.option.soul_barq_esna_critical_chance_bonus": "Critical Chance Bonus",
+  "soulmaster.option.soul_barq_esna_critical_chance_bonus.desc": "Extra critical chance of Soul spells against the target per level (0.05 = +5%).",
+
+  "soulmaster.option.soul_barq_esna_critical_damage_bonus": "Critical Damage Bonus",
+  "soulmaster.option.soul_barq_esna_critical_damage_bonus.desc": "Extra critical damage of Soul spells against the target per level (0.1 = +10%)."
 }

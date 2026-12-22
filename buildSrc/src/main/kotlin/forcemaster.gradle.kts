@@ -23,10 +23,9 @@ val runtimeMods = listOf(
 )
 
 val runtimeLibraries = listOf(
+    "com.github.ZsoltMolnarrr:TinyConfig:${dependencyVersion("tiny_config")}",
     "me.shedaniel.cloth:basic-math:${dependencyVersion("basic_math")}",
 )
-
-val tinyConfig = "com.github.ZsoltMolnarrr:TinyConfig:${dependencyVersion("tiny_config")}"
 
 repositories {
     exclusiveContent {
@@ -66,7 +65,4 @@ dependencies {
     }
     runtimeMods.forEach { add("modLocalRuntime", it) { isTransitive = false } }
     runtimeLibraries.forEach { add("localRuntime", it) { isTransitive = false } }
-
-    add("implementation", tinyConfig) { isTransitive = false }
-    add("include", tinyConfig) { isTransitive = false }
 }
