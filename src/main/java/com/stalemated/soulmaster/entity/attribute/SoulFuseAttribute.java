@@ -10,7 +10,8 @@ import static com.stalemated.soulmaster.Soulmaster.MOD_ID;
 
 public class SoulFuseAttribute {
 
-    public static Attribute SOUL_FUSE_MODIFIER = createAttribute("soul_fuse_modifier", 100.0, 100.0, 1024.0);
+    public static final double BASE = 100.0;
+    public static Attribute SOUL_FUSE_MODIFIER = createAttribute("soul_fuse_modifier", BASE, BASE, 1024.0);
 
     public static void registerAttributes() {
         register("soul_fuse_modifier", SOUL_FUSE_MODIFIER);

@@ -1,38 +1,35 @@
 {
-	"schemaVersion": 1,
-	"id": "soulmaster",
-	"version": "${version}",
-	"name": "Soulmaster",
-	"description": "Reworks Forcemaster RPG to scale with Soul Power.",
-	"authors": [
-		"Stalemated"
-	],
-	"contact": {
-		"homepage": "https://www.curseforge.com/minecraft/mc-mods/soulmaster-forcemaster-rpg",
-		"sources": "https://github.com/Stalemated/soulmaster",
-		"issues": "https://github.com/Stalemated/soulmaster/issues"
-	},
-	"license": "MIT",
-	"icon": "assets/soulmaster/soulmaster_icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"com.stalemated.soulmaster.Soulmaster"
-		],
-		"client": [
-			"com.stalemated.soulmaster.client.SoulmasterClient"
-		]
-	},
-	"mixins": [
-		"soulmaster.mixins.json"
-	],
-	"depends": {
-		"fabricloader": ">=0.14.21",
-		"minecraft": "~1.20.1",
-		"java": ">=17",
-		"fabric-api": "*",
-		"forcemaster_rpg": "*",
-		"spell_engine": ">=0.15.0",
-		"spell_power": ">=0.10.0"
-	}
+    "schemaVersion": 1,
+    "id": "${id}",
+    "version": "${version}",
+    "name": "${name}",
+    "description": "${description}",
+    "authors": [
+        "${author}"
+    ],
+    "contact": {
+        "homepage": "https://www.curseforge.com/minecraft/mc-mods/soulmaster-forcemaster-rpg",
+        "sources": "${sources}",
+        "issues": "${sources}/issues"
+    },
+    "license": "MIT",
+    "icon": "assets/${id}/soulmaster_icon.png",
+    "environment": "${environment}",
+    "entrypoints": {
+        "main": [
+            "com.stalemated.soulmaster.Soulmaster"
+        ],
+        "client": [
+            "com.stalemated.soulmaster.client.SoulmasterClient"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=${fabric_loader}",
+        "minecraft": "${minecraft}",
+        "java": ">=${java_version}",
+        "fabric-api": "*",
+        "forcemaster_rpg": "*",
+        "spell_engine": ">=0.15.0",
+        "spell_power": ">=0.10.0"
+    }
 }
