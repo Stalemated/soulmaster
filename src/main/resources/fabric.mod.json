@@ -29,7 +29,7 @@
         "java": ">=${java_version}",
         "fabric-api": "*",
         "s_lib": ">=${slib}",
-        "forcemaster_rpg": "*",
+        "forcemaster_rpg": "<3",
         "spell_engine": ">=0.15.0",
         "spell_power": ">=0.10.0"
     },
