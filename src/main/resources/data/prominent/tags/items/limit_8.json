@@ -6,6 +6,13 @@
         "forcemaster_rpg:aken_legs",
         "forcemaster_rpg:aken_feet",
         "forcemaster_rpg:ruby_knuckle",
-        "forcemaster_rpg:aeternium_knuckle"
+        "forcemaster_rpg:aeternium_knuckle",
+        {"id": "forcemaster_rpg:ender_dragon_knuckle", "required": false},
+        {"id": "forcemaster_rpg:elder_guardian_knuckle", "required": false},
+        {"id": "forcemaster_rpg:glacial_knuckle", "required": false},
+        {"id": "forcemaster_rpg:wither_knuckle", "required": false},
+        {"id": "forcemaster_rpg:legendary_golden_knuckle", "required": false},
+        {"id": "forcemaster_rpg:guardian_knuckle", "required": false},
+        {"id": "forcemaster_rpg:bloody_knuckle", "required": false}
     ]
 }
